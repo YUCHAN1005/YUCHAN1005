@@ -1,0 +1,81 @@
+# 안녕하세요 👋
+
+센서와 모터를 직접 다루는 임베디드·IoT 프로젝트로 시작해, 지금은 ROS 2로 협동로봇·시뮬레이션·웹 모니터를 잇는 프로젝트를 하고 있습니다.
+
+---
+
+## 🚧 Projects
+
+### 🚗 [문콕 방지 도어 제어 시스템](https://github.com/YUCHAN1005/door-ding-prevention) — 2024 DSC 지역리빙랩 지원사업
+> `2024.08 ~ 2024.12` · `6인 팀` · 개폐 장치 제작·실험 총괄
+
+ToF 센서로 옆 차량과의 거리를 인식해 일정 거리 이하에서는 문이 더 열리지 않게 멈추는 장치. 웜기어 힌지 스토퍼를 3D 모델링하고 실험용 차량·문짝을 3D 프린팅과 레이저 커팅으로 만들었습니다. 거리(ToF)와 힘(N) 로그를 시간 동기화하는 분석 코드를 작성해 예상 정지 지점과 실제 정지 지점을 비교했습니다.
+
+### 🚙 [전방위 주행 탐사 차량](https://github.com/YUCHAN1005/mecanum-explorer-car) — 2024 Smart IT 창작물 경진대회 금상
+> `2024.11 ~ 2024.12` · `2인 팀` · 섀시 제작·이동 제어
+
+메카넘휠 4개의 회전 방향 조합으로 8방향 이동과 제자리 회전을 하고, ESP32-CAM이 Wi-Fi AP로 실시간 영상과 웹 제어 화면을 제공하는 원격 탐사 차량. MDF 섀시를 레이저 커팅으로 만들고 팬틸트 카메라를 따로 제어했습니다.
+
+### 📱 [LLM 요금제 추천 챗봇](https://github.com/YUCHAN1005/kt-plan-recommend-chatbot)
+> `2025.09` · `Python · Flask · Gemini API`
+
+"3만원 이하로 유튜브 많이 봐요" 같은 문장을 Gemini가 조건 JSON으로 바꾸고, SQLite 요금제 DB에서 맞는 요금제를 찾는 챗봇. 시스템 프롬프트로 출력을 단일 JSON 객체로 강제하고(`무제한 → -1` 같은 변환 규칙), 세션별 대화 기록으로 이어지는 질문에서도 조건이 누적되게 했습니다.
+
+### 🛏️ [실내 낙상·수면 모니터링](https://github.com/YUCHAN1005/ainde-projects-2025) — AINDE 연구실
+> `2025.10 ~ 2025.11` · `학부연구생` · 임베디드 펌웨어
+
+평소에는 카메라 없이 60 GHz mmWave 레이더로 낙상·수면 상태를 감지하고, 낙상이 감지될 때만 ESP32-CAM이 촬영해 Telegram으로 보내는 프라이버시 친화형 시스템. 욕실·침실 센서 유닛이 ESP-NOW로 카메라 유닛에 이벤트를 보내고, Wi-Fi·Telegram 설정은 WiFiManager 웹 페이지에서 입력해 LittleFS에 저장하도록 했습니다. 같은 저장소에 청각장애인을 위한 수어 교육 웹페이지(팀 프로젝트 중 기본 레이아웃·수어 사전) 코드가 있습니다.
+
+### ☕ [냉·온열 스마트 컵홀더](https://github.com/YUCHAN1005/peltier-smart-cupholder)
+> `2026.03` · `ATmega328P · KiCad · Rhino 3D`
+
+L293D로 펠티어 소자 극성을 바꿔 버튼 하나로 냉각·가열을 전환하고, 나선형 슬롯 캠으로 3개의 암을 동시에 조이는 가변 그립을 넣은 차량용 컵홀더. INA219로 모터 전류를 재 컵에 닿으면 자동으로 멈추게 했고, 회로는 KiCad로 설계했습니다.
+
+### 🔬 [Pico W PCB 검사 셀](https://github.com/YUCHAN1005/pcb-inspection-cell) — ROKEY 협동로봇 프로젝트
+> `2026.11 ~ 2026.12` · `5인 팀` · 시스템 모니터·Isaac Sim 셀 담당
+
+컨베이어로 들어온 Pico W 보드를 카메라로 검사하고, M0609가 판정별 트레이에 옮겨 AMR이 반출하는 자동화 셀. 셀 상태를 관리하는 `cell_manager` 노드(벨트 구간·분기·긴급 정지·작업 이력 SQLite), rosbridge 실시간 모니터 웹과 Flask 이력 API, three.js 보드 3D 높이 보기를 만들었습니다. Isaac Sim 5.1로 컨베이어·검사 박스 카메라·흡착 그리퍼·AMR(iw_hub) 셀을 구성하고, 가짜 Isaac 노드로 비전·웹 담당자가 시뮬레이터 없이 동시에 개발할 수 있게 했습니다.
+
+### 🧱 [C-1 보도블록 포설·단차 검사](https://github.com/YUCHAN1005/c1-paving-inspection) — ROKEY 협동로봇 프로젝트
+> `2026.12` · `4인 팀` · 단차 검사 ROS 2 패키지 담당
+
+Doosan M0609와 RG2 그리퍼가 축소 모형 보도에 블록을 깐 뒤, 그리퍼 끝으로 블록 윗면을 눌러 단차를 재는 시스템. 힘 감지로 접촉 높이를 재는 `probe_z`와 교시 2점으로 작업 영역을 로봇 좌표로 바꾸는 모듈을 만들고, 4×3 칸마다 두 점을 지그재그 순서로 재 PASS·STEP_FAIL·MISSING·PROBE_TIMEOUT으로 판정하는 검사기를 구현했습니다. 결과는 작업자 HMI와 JSON 토픽으로 연동했고, 가짜 로봇 노드로 실기 없이 흐름을 시험해 실기 시간을 줄였습니다. 팀 1차 실물 시연에서 블록 24장 모두 합격(최대 높이 편차 1.17 mm).
+
+### 🧩 그 외
+
+| 저장소 | 내용 | 기술 |
+|---|---|---|
+| [voice-pick-and-place](https://github.com/YUCHAN1005/voice-pick-and-place) | 호출어 → 음성 인식 → 키워드 추출 → 물체 검출 → M0609 Pick & Place | ROS 2, YOLO, Whisper, GPT-4o, LangChain, RealSense |
+| [turtlebot3-lane-follower](https://github.com/YUCHAN1005/turtlebot3-lane-follower) | HSV 차선 검출 + PD 조향, 커브가 급할수록 감속 | ROS 2 Jazzy, Gazebo, OpenCV |
+| [ros2-patrol-robot](https://github.com/YUCHAN1005/ros2-patrol-robot) | 구역 순찰 액션 서버, 실행 중에도 센서 구독 처리 | ROS 2 Action, MultiThreadedExecutor |
+| [rosbag-web-topic-manager](https://github.com/YUCHAN1005/rosbag-web-topic-manager) | rosbag 토픽 조회·검색 웹, 실행 중 토픽 관리 | rosbag2_py, rclpy |
+| [image-chat-service](https://github.com/YUCHAN1005/image-chat-service) | 이미지 설명·채팅 웹 서비스 | FastAPI, OpenRouter 비전 모델 |
+| [elephant-robot-urdf](https://github.com/YUCHAN1005/elephant-robot-urdf) | 실측 치수 4족 보행 로봇 URDF (가동 관절 23개) | URDF, RViz |
+
+---
+
+## 🗓️ Timeline
+
+| 시점 | 경험 | 구분 |
+|---|---|---|
+| 2021.06 | 국제문화기술진흥원 창업발명공모전 단체상 | 🏆 수상 |
+| 2024.06 ~ 2025.12 | 백석대학교 AI 임베디드 연구실 AINDE 학부연구생 | 🔬 연구 |
+| 2024.08 ~ 2024.12 | 문콕 방지 도어 제어 시스템 (DSC 지역리빙랩 지원사업) | 🚀 프로젝트 |
+| 2024.11 ~ 2024.12 | 전방위 주행 탐사 차량 | 🚀 프로젝트 |
+| 2024.12 | 백석대학교 Smart IT 창작물 경진대회 금상 | 🏆 수상 |
+| 2025.07 | 한국융합학회 캡스톤디자인 경진대회 우수상 | 🏆 수상 |
+| 2025.09 | LLM 요금제 추천 챗봇 | 🚀 프로젝트 |
+| 2026.11 ~ 2026.12 | ROKEY 협동로봇 프로젝트 — Pico W PCB 검사 셀 | 🚀 프로젝트 |
+| 2026.12 | ROKEY 협동로봇 프로젝트 — C-1 보도블록 포설·단차 검사 | 🚀 프로젝트 |
+
+---
+
+## 🛠️ 기술 스택
+
+**Robotics** · ROS 2 (Jazzy) · Doosan M0609 (DSR API) · OnRobot RG2 · Isaac Sim · Nav2 · Gazebo · RViz · URDF<br>
+**Embedded / IoT** · Arduino · ESP32 · ESP32-CAM · ATmega328P · ESP-NOW · mmWave 레이더 · ToF · INA219<br>
+**Vision / AI** · OpenCV · YOLO · Whisper · Gemini API · GPT-4o · LangChain<br>
+**Web / Backend** · Flask · FastAPI · rosbridge · three.js · SQLite · MySQL · HTML/CSS/JavaScript<br>
+**Language** · C · C++ · Python · Java<br>
+**Hardware** · KiCad · Rhino 3D · 3D 모델링·프린팅 · 레이저 커팅 (xTool)<br>
+**Tools** · Git · Linux
