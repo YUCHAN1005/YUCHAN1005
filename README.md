@@ -27,7 +27,7 @@ ToF 센서로 옆 차량과의 거리를 인식해 일정 거리 이하에서는
 평소에는 카메라 없이 60 GHz mmWave 레이더로 낙상·수면 상태를 감지하고, 낙상이 감지될 때만 ESP32-CAM이 촬영해 Telegram으로 보내는 프라이버시 친화형 시스템. 욕실·침실 센서 유닛이 ESP-NOW로 카메라 유닛에 이벤트를 보내고, Wi-Fi·Telegram 설정은 WiFiManager 웹 페이지에서 입력해 LittleFS에 저장하도록 했습니다. 같은 저장소에 청각장애인을 위한 수어 교육 웹페이지(팀 프로젝트 중 기본 레이아웃·수어 사전) 코드가 있습니다.
 
 ### ☕ [냉·온열 스마트 컵홀더](https://github.com/YUCHAN1005/peltier-smart-cupholder)
-> `2026.03` · `ATmega328P · KiCad · Rhino 3D`
+> `2026.03` · `ATmega328P · KiCad`
 
 L293D로 펠티어 소자 극성을 바꿔 버튼 하나로 냉각·가열을 전환하고, 나선형 슬롯 캠으로 3개의 암을 동시에 조이는 가변 그립을 넣은 차량용 컵홀더. INA219로 모터 전류를 재 컵에 닿으면 자동으로 멈추게 했고, 회로는 KiCad로 설계했습니다.
 
@@ -74,8 +74,8 @@ Doosan M0609와 RG2 그리퍼가 축소 모형 보도에 블록을 깐 뒤, 그�
 
 **Robotics** · ROS 2 (Jazzy) · Doosan M0609 (DSR API) · OnRobot RG2 · Isaac Sim · Nav2 · Gazebo · RViz · URDF<br>
 **Embedded / IoT** · Arduino · ESP32 · ESP32-CAM · ATmega328P · ESP-NOW · mmWave 레이더 · ToF · INA219<br>
-**Vision / AI** · OpenCV · YOLO · Whisper · Gemini API · GPT-4o · LangChain<br>
-**Web / Backend** · Flask · FastAPI · rosbridge · three.js · SQLite · MySQL · HTML/CSS/JavaScript<br>
+**Vision / AI** · OpenCV · YOLO · Whisper · Gemini API · GPT-4o · LangChain · Claude<br>
 **Language** · C · C++ · Python · Java<br>
-**Hardware** · KiCad · Rhino 3D · 3D 모델링·프린팅 · 레이저 커팅 (xTool)<br>
-**Tools** · Git · Linux
+**Hardware** · KiCad · Shapr3D · 3D 모델링·프린팅 · 레이저 커팅 (xTool)<br>
+**Tools** · Git · Linux<br>
+**그 외** · Flask · FastAPI · rosbridge · three.js · SQLite · MySQL · HTML/CSS/JavaScript
