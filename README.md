@@ -81,7 +81,7 @@ Doosan M0609와 RG2 그리퍼가 축소 모형 보도에 블록을 깐 뒤, 그�
 
 **Robotics** · ROS 2 (Jazzy) · Doosan 협동로봇 (DSR API) · Isaac Sim · Nav2 · RViz · URDF<br>
 **Embedded / IoT** · Arduino · ESP32 · ESP32-CAM · ATmega328P · ESP-NOW · mmWave 레이더 · ToF · INA219<br>
-**Vision / AI** · OpenCV · YOLO · Whisper · Gemini API · GPT-4o · LangChain · Claude<br>
+**Vision / AI** · OpenCV · YOLO · Gemini API · Claude<br>
 **Language** · C · C++ · Python · Java<br>
 **Hardware** · KiCad · Shapr3D · 3D 모델링·프린팅 · 레이저 커팅 (xTool)<br>
 **Tools** · Git · Linux<br>
