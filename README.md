@@ -34,7 +34,7 @@ L293D로 펠티어 소자 극성을 바꿔 버튼 하나로 냉각·가열을 �
 ### 🔬 [Pico W PCB 검사 셀](https://github.com/YUCHAN1005/pcb-inspection-cell) — ROKEY 협동로봇 프로젝트
 > `2026.11 ~ 2026.12` · `5인 팀` · 시스템 모니터·Isaac Sim 셀 담당
 
-컨베이어로 들어온 Pico W 보드를 카메라로 검사하고, M0609가 판정별 트레이에 옮겨 AMR이 반출하는 자동화 셀. 셀 상태를 관리하는 `cell_manager` 노드(벨트 구간·분기·긴급 정지·작업 이력 SQLite)를 만들고, Isaac Sim 5.1로 컨베이어·검사 박스 카메라·흡착 그리퍼·AMR(iw_hub) 셀을 구성했습니다. 가짜 Isaac 노드로 비전·웹 담당자가 시뮬레이터 없이 동시에 개발할 수 있게 했습니다. 실시간 모니터 웹(rosbridge), 이력 API(Flask), 보드 3D 높이 보기(three.js)는 Claude를 활용해 만들었습니다.
+컨베이어로 들어온 Pico W 보드를 카메라로 검사하고, M0609가 판정별 트레이에 옮겨 AMR이 반출하는 자동화 셀. 셀 상태를 관리하는 `cell_manager` 노드(벨트 구간·분기·긴급 정지·작업 이력 SQLite)를 만들고, Isaac Sim 5.1로 컨베이어·검사 박스 카메라·흡착 그리퍼·AMR(iw_hub) 셀을 구성했습니다. 가짜 Isaac 노드로 비전·웹 담당자가 시뮬레이터 없이 동시에 개발할 수 있게 했습니다.
 
 ### 🧱 [C-1 보도블록 포설·단차 검사](https://github.com/YUCHAN1005/c1-paving-inspection) — ROKEY 협동로봇 프로젝트
 > `2026.12` · `4인 팀` · 단차 검사 ROS 2 패키지 담당
@@ -72,7 +72,7 @@ Doosan M0609와 RG2 그리퍼가 축소 모형 보도에 블록을 깐 뒤, 그�
 
 ## 🛠️ 기술 스택
 
-**Robotics** · ROS 2 (Jazzy) · Doosan M0609 (DSR API) · OnRobot RG2 · Isaac Sim · Nav2 · Gazebo · RViz · URDF<br>
+**Robotics** · ROS 2 (Jazzy) · Doosan 협동로봇 (DSR API) · Isaac Sim · Nav2 · Gazebo · RViz · URDF<br>
 **Embedded / IoT** · Arduino · ESP32 · ESP32-CAM · ATmega328P · ESP-NOW · mmWave 레이더 · ToF · INA219<br>
 **Vision / AI** · OpenCV · YOLO · Whisper · Gemini API · GPT-4o · LangChain · Claude<br>
 **Language** · C · C++ · Python · Java<br>
