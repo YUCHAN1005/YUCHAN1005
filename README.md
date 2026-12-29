@@ -46,17 +46,6 @@ Isaac Sim 5.1 디지털 트윈으로 만든 Pico W 기판 검사·조립 자동�
 
 Doosan M0609와 RG2 그리퍼가 축소 모형 보도에 블록을 깐 뒤, 그리퍼 끝으로 블록 윗면을 눌러 단차를 재는 시스템. 힘 감지로 접촉 높이를 재는 `probe_z`와 교시 2점으로 작업 영역을 로봇 좌표로 바꾸는 모듈을 만들고, 4×3 칸마다 두 점을 지그재그 순서로 재 PASS·STEP_FAIL·MISSING·PROBE_TIMEOUT으로 판정하는 검사기를 구현했습니다. 결과는 작업자 HMI와 JSON 토픽으로 연동했고, 가짜 로봇 노드로 실기 없이 흐름을 시험해 실기 시간을 줄였습니다. 팀 1차 실물 시연에서 블록 24장 모두 합격(최대 높이 편차 1.17 mm).
 
-### 🧩 그 외
-
-| 저장소 | 내용 | 기술 |
-|---|---|---|
-| [voice-pick-and-place](https://github.com/YUCHAN1005/voice-pick-and-place) | 호출어 → 음성 인식 → 키워드 추출 → 물체 검출 → M0609 Pick & Place | ROS 2, YOLO, Whisper, GPT-4o, LangChain, RealSense |
-| [turtlebot3-lane-follower](https://github.com/YUCHAN1005/turtlebot3-lane-follower) | HSV 차선 검출 + PD 조향, 커브가 급할수록 감속 | ROS 2 Jazzy, Gazebo, OpenCV |
-| [ros2-patrol-robot](https://github.com/YUCHAN1005/ros2-patrol-robot) | 구역 순찰 액션 서버, 실행 중에도 센서 구독 처리 | ROS 2 Action, MultiThreadedExecutor |
-| [rosbag-web-topic-manager](https://github.com/YUCHAN1005/rosbag-web-topic-manager) | rosbag 토픽 조회·검색 웹, 실행 중 토픽 관리 | rosbag2_py, rclpy |
-| [image-chat-service](https://github.com/YUCHAN1005/image-chat-service) | 이미지 설명·채팅 웹 서비스 | FastAPI, OpenRouter 비전 모델 |
-| [elephant-robot-urdf](https://github.com/YUCHAN1005/elephant-robot-urdf) | 실측 치수 4족 보행 로봇 URDF (가동 관절 23개) | URDF, RViz |
-
 ---
 
 ## 🔍 확인한 것들
@@ -90,7 +79,7 @@ Doosan M0609와 RG2 그리퍼가 축소 모형 보도에 블록을 깐 뒤, 그�
 
 ## 🛠️ 기술 스택
 
-**Robotics** · ROS 2 (Jazzy) · Doosan 협동로봇 (DSR API) · Isaac Sim · Nav2 · Gazebo · RViz · URDF<br>
+**Robotics** · ROS 2 (Jazzy) · Doosan 협동로봇 (DSR API) · Isaac Sim · Nav2 · RViz · URDF<br>
 **Embedded / IoT** · Arduino · ESP32 · ESP32-CAM · ATmega328P · ESP-NOW · mmWave 레이더 · ToF · INA219<br>
 **Vision / AI** · OpenCV · YOLO · Whisper · Gemini API · GPT-4o · LangChain · Claude<br>
 **Language** · C · C++ · Python · Java<br>
