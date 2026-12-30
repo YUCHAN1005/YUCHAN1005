@@ -24,7 +24,7 @@ ToF 센서로 옆 차량과의 거리를 인식해 일정 거리 이하에서는
 ### 🛏️ [실내 낙상·수면 모니터링](https://github.com/YUCHAN1005/fall-sleep-monitor) — 2025 Smart IT 창작물 경진대회 금상
 > `임베디드 펌웨어`
 
-평소에는 카메라 없이 60 GHz mmWave 레이더로 낙상·수면 상태를 감지하고, 낙상이 감지될 때만 ESP32-CAM이 촬영해 Telegram으로 보내는 프라이버시 친화형 시스템. 욕실·침실 센서 유닛이 ESP-NOW로 카메라 유닛에 이벤트를 보내고, Wi-Fi·Telegram 설정은 WiFiManager 웹 페이지에서 입력해 LittleFS에 저장하도록 했습니다. 같은 저장소에 청각장애인을 위한 수어 교육 웹페이지(팀 프로젝트 중 기본 레이아웃·수어 사전) 코드가 있습니다.
+평소에는 카메라 없이 60 GHz mmWave 레이더로 낙상·수면 상태를 감지하고, 낙상이 감지될 때만 ESP32-CAM이 촬영해 Telegram으로 보내는 프라이버시 친화형 시스템. 욕실·침실 센서 유닛이 ESP-NOW로 카메라 유닛에 이벤트를 보내고, Wi-Fi·Telegram 설정은 WiFiManager 웹 페이지에서 입력해 LittleFS에 저장하도록 했습니다.
 
 ### 🤟 [청각장애인을 위한 수어 교육 웹페이지](https://github.com/YUCHAN1005/sign-language-web) — 2025 Smart IT 창작물 경진대회 금상
 > `4인 팀` · 공통 레이아웃·수어 사전 페이지 담당
